@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SWEETVERSE — Мир, где каждый день становится слаще!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Rubik:wght@700;800;900&family=Rubik+Spray+Paint&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/modals.css" />
+</head>
+<body>
+
+  
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-logo">
+        <img class="brand-logo-img" src="images/logo-s.png" alt="SWEETVERSE" />
+        <span class="brand-name">
+          <span class="brand-sweet">sweet</span><span class="brand-verse">verse</span>
+          <img class="brand-sparkle" src="images/star.png" alt="" />
+        </span>
+      </a>
+
+      <nav class="nav-pill" aria-label="Основное меню">
+        <a href="index.html" class="nav-link active">Главная</a>
+        <a href="catalog.html" class="nav-link">Каталог</a>
+        <a href="about.html" class="nav-link">О нас</a>
+        <a href="contacts.html" class="nav-link">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="searchHeaderBtn" aria-label="Поиск">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn" id="favHeaderBtn" aria-label="Избранное">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="fav-count-dot" id="favCountDot">0</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="profileHeaderBtn" aria-label="Личный кабинет">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </button>
+
+        <button type="button" class="cart-pill-btn" id="cartHeaderBtn">
+          <span>Корзина</span>
+          <span class="cart-count-badge" id="cartCountBadge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+ 
+  <section class="hero-section">
+    <!-- Оригинальное качественное фото главного блока целиком -->
+    <img class="hero-bg-img" src="images/hero-bg.jpg" alt="SWEETVERSE" />
+
+    <div class="hero-gradient-overlay" aria-hidden="true"></div>
+
+    
+    <div class="hero-badge-welcome">
+      Добро пожаловать в<br />SWEETVERSE
+    </div>
+    <div class="hero-badge-tasty">
+      100%<br />ВКУСНО
+    </div>
+
+    
+    <div class="hero-badge-goodmood">
+      <span>GOOD<br />MOOD</span>
+      <span style="font-size: 19px; margin-top: 2px;">♡</span>
+      <svg class="goodmood-star" viewBox="0 0 24 24" fill="none">
+        <path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z" fill="#D6F65A" stroke="#FFFFFF" stroke-width="1.5"/>
+      </svg>
+    </div>
+
+    <div class="hero-overlay">
+      <div class="hero-inner">
+        <div class="hero-title-wrap">
+          <span class="layered-word hero-word-sweet">
+            <span class="layer-back" aria-hidden="true">SWEET</span>
+            <span class="layer-front">SWEET</span>
+          </span>
+          <span class="layered-word hero-word-verse">
+            <span class="layer-back" aria-hidden="true">VERSE</span>
+            <span class="layer-front">VERSE</span>
+          </span>
+        </div>
+
+        <h1 class="hero-subtitle">Мир, где каждый день становится <span class="accent">слаще!</span></h1>
+        <p class="hero-desc">Мармелад и маленькие поводы для большого счастья</p>
+
+        <div class="hero-cta-wrap">
+          <svg class="cta-sparkle-outline" viewBox="0 0 24 24" fill="none">
+            <path d="M12 1L14.2 9.8L23 12L14.2 14.2L12 23L9.8 14.2L1 12L9.8 9.8L12 1Z" fill="rgba(255,31,143,0.45)" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round"/>
+          </svg>
+          <a href="catalog.html" class="hero-cta-btn">
+            <span>Найти свое счастье</span>
+            <span style="font-size: 32px;">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="hero-bottom-curve" aria-hidden="true">
+      <svg viewBox="0 0 1440 18" preserveAspectRatio="none">
+        <path d="M0,18 Q720,0 1440,18 L1440,18 L0,18 Z" fill="#FFF8E6"/>
+      </svg>
+    </div>
+  </section>
+
+
+  <div class="marquee-bar" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-group">
+        <span>GOOD MOOD</span>
+        <img class="marquee-star" src="images/star.png" alt="" />
+        <span>MORE CANDY MORE HAPPY</span>
+        <img class="marquee-star" src="images/star.png" alt="" />
+        <span>GOOD MOOD</span>
+        <img class="marquee-star" src="images/star.png" alt="" />
+        <span>MORE CANDY MORE HAPPY</span>
+        <img class="marquee-star" src="images/star.png" alt="" />
+      </div>
+      <div class="marquee-group">
+        <span>GOOD MOOD</span>
+        <img class="marquee-star" src="images/star.png" alt="" />
+        <span>MORE CANDY MORE HAPPY</span>
+        <img class="marquee-star" src="images/star.png" alt="" />
+        <span>GOOD MOOD</span>
+        <img class="marquee-star" src="images/star.png" alt="" />
+        <span>MORE CANDY MORE HAPPY</span>
+        <img class="marquee-star" src="images/star.png" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 4 ВСЕЛЕННЫЕ ВКУСА ================= -->
+  <section class="moods-section">
+    <div class="moods-bg-pattern" aria-hidden="true"></div>
+    <div class="moods-inner">
+      <div class="moods-header">
+        <div>
+          <span class="pill-tag-purple">4 вселенные вкуса</span>
+          <h2 class="moods-title">ВЫБЕРИТЕ СВОЕ НАСТРОЕНИЕ</h2>
+        </div>
+        <p class="moods-right-note">Каждая коллекция SWEETVERSE создана под особое настроение</p>
+      </div>
+
+      <div class="moods-grid">
+        <article class="mood-card mood-energy">
+          <div>
+            <h3 class="mood-card-title">ENERGY</h3>
+            <p class="mood-card-desc">Апельсиновые сладости, искристые цитрусовые кольца, манго и маракуйя.</p>
+          </div>
+          <div>
+            <a href="catalog.html?mood=ENERGY" class="mood-card-img-frame">
+              <img src="images/energy.jpg" alt="Коллекция ENERGY" />
+            </a>
+            <a href="catalog.html?mood=ENERGY" class="mood-card-link">Открыть ENERGY →</a>
+          </div>
+        </article>
+
+        <article class="mood-card mood-love">
+          <div>
+            <h3 class="mood-card-title">LOVE</h3>
+            <p class="mood-card-desc">Клубничные желейные мишки, подарочные боксы.</p>
+          </div>
+          <div>
+            <a href="catalog.html?mood=LOVE" class="mood-card-img-frame">
+              <img src="images/love.jpg" alt="Коллекция LOVE" />
+            </a>
+            <a href="catalog.html?mood=LOVE" class="mood-card-link">Открыть LOVE →</a>
+          </div>
+        </article>
+
+        <article class="mood-card mood-fresh">
+          <div>
+            <h3 class="mood-card-title">FRESH</h3>
+            <p class="mood-card-desc">Фруктовые дольки лайма и киви, мятные лагуны кисло-сладкие ленты.</p>
+          </div>
+          <div>
+            <a href="catalog.html?mood=FRESH" class="mood-card-img-frame">
+              <img src="images/fresh.jpg" alt="Коллекция FRESH" />
+            </a>
+            <a href="catalog.html?mood=FRESH" class="mood-card-link">Открыть FRESH →</a>
+          </div>
+        </article>
+
+        <article class="mood-card mood-magic">
+          <div>
+            <h3 class="mood-card-title">MAGIC</h3>
+            <p class="mood-card-desc">Желейные планеты, хрустящие кристаллы и мерцающие звёзды.</p>
+          </div>
+          <div>
+            <a href="catalog.html?mood=MAGIC" class="mood-card-img-frame">
+              <img src="images/magic.jpg" alt="Коллекция MAGIC" />
+            </a>
+            <a href="catalog.html?mood=MAGIC" class="mood-card-link">Открыть MAGIC →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="obsession-section">
+    <svg class="obs-star-deco" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+      <path d="M32 2L34 30L62 32L34 34L32 62L30 34L2 32L30 30L32 2Z" fill="#FFFFFF"/>
+      <path d="M12 12L31 31L52 52M52 12L31 31L12 52" stroke="#FFFFFF" stroke-width="1.4"/>
+    </svg>
+
+    <div class="obsession-inner">
+      <div>
+        <span class="pill-tag-white">Добро пожаловать в SWEETVERSE</span>
+
+        <div class="obsession-title">
+          <svg class="obs-star-behind" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <path d="M32 2L34 30L62 32L34 34L32 62L30 34L2 32L30 30L32 2Z" fill="#FFFFFF"/>
+            <path d="M10 10L31 31L54 54M54 10L31 31L10 54" stroke="#FFFFFF" stroke-width="1.5"/>
+          </svg>
+          <span class="layered-word obs-line-1">
+            <span class="layer-back" aria-hidden="true">THE SWEETEST</span>
+            <span class="layer-front">THE SWEETEST</span>
+          </span>
+          <span class="layered-word obs-line-2">
+            <span class="layer-back" aria-hidden="true">OBSESSION</span>
+            <span class="layer-front">OBSESSION</span>
+          </span>
+        </div>
+
+        <p class="obsession-text">
+          Мы верим, что счастье прячется в мелочах: в любимом вкусе, неожиданном подарке и моменте, который хочется растянуть подольше.
+        </p>
+
+        <div class="obsession-btn-wrap">
+          <svg class="cta-sparkle-outline" viewBox="0 0 24 24" fill="none">
+            <path d="M12 1L14.2 9.8L23 12L14.2 14.2L12 23L9.8 14.2L1 12L9.8 9.8L12 1Z" fill="rgba(198,33,198,0.45)" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round"/>
+          </svg>
+          <a href="about.html" class="obsession-btn">
+            <span>Познакомиться с нами</span>
+            <span>↗</span>
+          </a>
+        </div>
+      </div>
+      <div class="obsession-visual">
+        <img src="images/bear-splash.png" alt="Маскот мармеладный мишка" />
+      </div>
+    </div>
+  </section>
+
+  <section class="club-section">
+    <div class="club-worms-bg" aria-hidden="true"></div>
+    <div class="club-inner">
+      <div class="club-left">
+        <div class="club-mail-badge" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+            <path d="M22 6l-10 7L2 6"></path>
+          </svg>
+        </div>
+
+        <div class="club-heading">
+          <span class="layered-word club-line club-word-white">
+            <span class="layer-back" aria-hidden="true">СТАНЬТЕ ЧАСТЬЮ НАШЕГО</span>
+            <span class="layer-front">СТАНЬТЕ ЧАСТЬЮ НАШЕГО</span>
+          </span>
+          <div class="club-line">
+            <span class="layered-word club-word-lime">
+              <span class="layer-back" aria-hidden="true">МАРМЕЛАДНОГО</span>
+              <span class="layer-front">МАРМЕЛАДНОГО</span>
+            </span>
+            <span class="layered-word club-word-white" style="margin-left: 8px;">
+              <span class="layer-back" aria-hidden="true">КЛУБА</span>
+              <span class="layer-front">КЛУБА</span>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <p class="club-form-label" id="clubFormLabel">Давай дружить и сладко жить!</p>
+        <form class="club-input-pill" id="clubSubscribeForm">
+          <input type="email" id="clubEmailInput" placeholder="Email" required />
+          <button type="submit" class="club-submit-btn" aria-label="Подписаться">→</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ПОДВАЛ ================= -->
+  <footer class="site-footer" id="contacts">
+    <div class="footer-inner">
+      <div>
+        <a href="index.html" class="brand-logo">
+          <img class="brand-logo-img" src="images/logo-s.png" alt="SWEETVERSE" />
+          <span class="brand-name">
+            <span class="brand-sweet">sweet</span><span class="brand-verse">verse</span>
+            <img class="brand-sparkle" src="images/star.png" alt="" />
+          </span>
+        </a>
+      </div>
+
+      <ul class="footer-nav-list">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="about.html">О нас</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+
+      <ul class="footer-contact-list">
+        <li><span>Оренбург, Гагарина 34</span></li>
+        <li><span>+7 (988) 555-55-55</span></li>
+        <li><span>sweetverse@mail.ru</span></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+</body>
+</html>
