@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Каталог сладостей — SWEETVERSE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Rubik:wght@700;800;900&family=Rubik+Spray+Paint&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/catalog.css" />
+  <link rel="stylesheet" href="css/modals.css" />
+</head>
+<body>
+
+  <!-- ================= ШАПКА ================= -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-logo">
+        <img class="brand-logo-img" src="images/logo-s.png" alt="SWEETVERSE" />
+        <span class="brand-name">
+          <span class="brand-sweet">sweet</span><span class="brand-verse">verse</span>
+          <img class="brand-sparkle" src="images/star.png" alt="" />
+        </span>
+      </a>
+
+      <nav class="nav-pill" aria-label="Основное меню">
+        <a href="index.html" class="nav-link">Главная</a>
+        <a href="catalog.html" class="nav-link active">Каталог</a>
+        <a href="about.html" class="nav-link">О нас</a>
+        <a href="contacts.html" class="nav-link">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="searchHeaderBtn" aria-label="Поиск">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn" id="favHeaderBtn" aria-label="Избранное">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="fav-count-dot" id="favCountDot">0</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="profileHeaderBtn" aria-label="Личный кабинет">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </button>
+
+        <button type="button" class="cart-pill-btn" id="cartHeaderBtn">
+          <span>Корзина</span>
+          <span class="cart-count-badge" id="cartCountBadge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= ВИТРИНА КАТАЛОГА С ДИНАМИЧЕСКОЙ ТЕМОЙ ================= -->
+  <section class="catalog-showcase-wrap">
+    <div class="catalog-showcase" id="catalogShowcase">
+      <div class="catalog-showcase-inner">
+      <div class="showcase-left">
+        <span class="showcase-tag" id="showcaseMoodTag">★ CANDY LAB • ВСЕ КОЛЛЕКЦИИ</span>
+        <div class="showcase-title">
+          <span class="layered-word showcase-line-1">
+            <span class="layer-back" aria-hidden="true">CANDY LAB</span>
+            <span class="layer-front">CANDY LAB</span>
+          </span>
+          <span class="layered-word showcase-line-2">
+            <span class="layer-back" aria-hidden="true">КАТАЛОГ ВКУСОВ</span>
+            <span class="layer-front">КАТАЛОГ ВКУСОВ</span>
+          </span>
+        </div>
+        <p class="showcase-desc" id="showcaseDescText">
+          Нажмите на любое настроение — вся страница переключится в его атмосферу, цвет и вкус!
+        </p>
+        <div class="showcase-stats-row">
+          <span class="stat-sticker" id="foundCountText">Найдено сладостей: 9</span>
+          <button type="button" class="surprise-btn" id="surpriseBtn">🎲 Удиви меня!</button>
+        </div>
+      </div>
+
+      <!-- Мини-карточка «Выбор коллекции» справа -->
+      <div class="showcase-spotlight" id="showcaseSpotlight">
+        <div class="spotlight-header">
+          <span>★ ХИТ КОЛЛЕКЦИИ</span>
+          <span id="spotlightMoodLabel">SWEETVERSE</span>
+        </div>
+        <div class="spotlight-body">
+          <img class="spotlight-img" id="spotlightImg" src="images/cat-hearts.jpg" alt="Хит коллекции" />
+          <div>
+            <div class="spotlight-title" id="spotlightTitle">Клубничные мишки LOVE</div>
+            <span class="spotlight-price" id="spotlightPrice">450 ₽</span>
+          </div>
+        </div>
+      </div>
+      </div>
+    </div>
+
+    <!-- Динамическая лента настроения -->
+    <div class="mood-ticker-wrap" aria-hidden="true">
+      <div class="mood-ticker-track" id="moodTickerTrack"></div>
+    </div>
+  </section>
+
+  <!-- ================= ПОЛНОШИРИННАЯ ПАНЕЛЬ ФИЛЬТРОВ ================= -->
+  <section class="filters-panel" aria-label="Фильтры каталога">
+    <div class="filters-inner">
+        <div class="filter-row">
+          <span class="filter-label">Настроение:</span>
+          <div class="mood-filter-list" id="moodFilterButtons">
+            <button type="button" class="mood-pill-btn active" data-mood="ALL">Все вкусы</button>
+            <button type="button" class="mood-pill-btn" data-mood="ENERGY">⚡ ENERGY (Цитрус)</button>
+            <button type="button" class="mood-pill-btn" data-mood="LOVE">❤️ LOVE (Клубника)</button>
+            <button type="button" class="mood-pill-btn" data-mood="FRESH">🍏 FRESH (Лайм и мята)</button>
+            <button type="button" class="mood-pill-btn" data-mood="MAGIC">✨ MAGIC (3D-планеты)</button>
+          </div>
+        </div>
+
+        <div class="filter-controls-row">
+          <div class="price-filter-group">
+            <label for="priceRangeInput" class="price-label-line">
+              Максимальная цена: <span class="price-value-accent" id="priceRangeValue">до 1600 ₽</span>
+            </label>
+            <input type="range" id="priceRangeInput" class="price-range-slider" min="250" max="1600" step="50" value="1600" />
+          </div>
+
+          <div class="sort-filter-group">
+            <label for="sortSelect" class="filter-label">Сортировка:</label>
+            <select id="sortSelect" class="sort-select">
+              <option value="popular">По популярности</option>
+              <option value="cheap">Сначала дешевле</option>
+              <option value="expensive">Сначала дороже</option>
+            </select>
+            <button type="button" class="reset-filters-btn" id="resetFiltersBtn">Сбросить</button>
+          </div>
+        </div>
+    </div>
+  </section>
+
+  <!-- ================= СЕТКА КАТАЛОГА ================= -->
+  <main class="catalog-main">
+    <div class="catalog-container">
+      <!-- Сетка стикер-карточек товаров -->
+      <section class="products-grid" id="productsGrid"></section>
+    </div>
+  </main>
+
+  <!-- ================= ПОДВАЛ ================= -->
+  <footer class="site-footer" id="contacts">
+    <div class="footer-inner">
+      <div>
+        <a href="index.html" class="brand-logo">
+          <img class="brand-logo-img" src="images/logo-s.png" alt="SWEETVERSE" />
+          <span class="brand-name">
+            <span class="brand-sweet">sweet</span><span class="brand-verse">verse</span>
+            <img class="brand-sparkle" src="images/star.png" alt="" />
+          </span>
+        </a>
+      </div>
+
+      <ul class="footer-nav-list">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="about.html">О нас</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+
+      <ul class="footer-contact-list">
+        <li><span>Оренбург, Гагарина 34</span></li>
+        <li><span>+7 (988) 555-55-55</span></li>
+        <li><span>sweetverse@mail.ru</span></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/catalog.js"></script>
+</body>
+</html>
