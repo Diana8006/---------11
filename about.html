@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>О нас — SWEETVERSE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Rubik:wght@700;800;900&family=Rubik+Spray+Paint&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/about.css" />
+  <link rel="stylesheet" href="css/modals.css" />
+</head>
+<body>
+
+  <!-- ================= ШАПКА ================= -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-logo">
+        <img class="brand-logo-img" src="images/logo-s.png" alt="SWEETVERSE" />
+        <span class="brand-name">
+          <span class="brand-sweet">sweet</span><span class="brand-verse">verse</span>
+          <img class="brand-sparkle" src="images/star.png" alt="" />
+        </span>
+      </a>
+
+      <nav class="nav-pill" aria-label="Основное меню">
+        <a href="index.html" class="nav-link">Главная</a>
+        <a href="catalog.html" class="nav-link">Каталог</a>
+        <a href="about.html" class="nav-link active">О нас</a>
+        <a href="contacts.html" class="nav-link">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="searchHeaderBtn" aria-label="Поиск">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn" id="favHeaderBtn" aria-label="Избранное">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="fav-count-dot" id="favCountDot">0</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="profileHeaderBtn" aria-label="Личный кабинет">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </button>
+
+        <button type="button" class="cart-pill-btn" id="cartHeaderBtn">
+          <span>Корзина</span>
+          <span class="cart-count-badge" id="cartCountBadge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= ПОЛНОШИРИННЫЙ БАННЕР «О НАС» ================= -->
+  <section class="about-hero">
+    <div class="about-hero-inner">
+      <div>
+        <span class="about-badge">★ НАША ВСЕЛЕННАЯ СЛАДОСТЕЙ</span>
+        <div class="about-hero-title">
+          <span class="layered-word about-line-1">
+            <span class="layer-back" aria-hidden="true">SWEETVERSE</span>
+            <span class="layer-front">SWEETVERSE</span>
+          </span>
+          <span class="layered-word about-line-2">
+            <span class="layer-back" aria-hidden="true">БОЛЬШЕ ЧЕМ МАРМЕЛАД</span>
+            <span class="layer-front">БОЛЬШЕ ЧЕМ МАРМЕЛАД</span>
+          </span>
+        </div>
+        <p class="about-hero-lead">
+          Мы создали место, где сладости подбираются под настроение: от бодрящего цитрусового утра до космических 3D-планет для уютного вечера.
+        </p>
+
+        <div class="hero-metrics-row">
+          <div class="metric-card">
+            <div class="metric-num">4</div>
+            <div class="metric-label">вселенные вкуса</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-num">100%</div>
+            <div class="metric-label">фруктовый пектин</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-num">10 000+</div>
+            <div class="metric-label">счастливых боксов</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-hero-visual">
+        <div class="hero-collage-frame">
+          <span class="hero-year-sticker">С 2024 ГОДА ★</span>
+          <img src="images/about-hero-shop.jpg" alt="Мармеладный бар SWEETVERSE" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= БЕГУЩАЯ СТРОКА ИСТОРИИ ================= -->
+  <div class="story-ticker-bar" aria-hidden="true">
+    <div class="story-ticker-track">
+      <div class="story-ticker-group">
+        <span>SWEETVERSE STORY</span>
+        <span>★</span>
+        <span>100% НАТУРАЛЬНЫЙ ПЕКТИН</span>
+        <span>★</span>
+        <span>СВЕЖИЕ ПАРТИИ КАЖДУЮ НЕДЕЛЮ</span>
+        <span>★</span>
+        <span>ОРЕНБУРГ, ГАГАРИНА 34</span>
+        <span>★</span>
+      </div>
+      <div class="story-ticker-group">
+        <span>SWEETVERSE STORY</span>
+        <span>★</span>
+        <span>100% НАТУРАЛЬНЫЙ ПЕКТИН</span>
+        <span>★</span>
+        <span>СВЕЖИЕ ПАРТИИ КАЖДУЮ НЕДЕЛЮ</span>
+        <span>★</span>
+        <span>ОРЕНБУРГ, ГАГАРИНА 34</span>
+        <span>★</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= ИНТЕРАКТИВНЫЙ МАРШРУТ «КАК РОЖДАЕТСЯ ВКУС» ================= -->
+  <section class="story-section">
+    <div class="section-container">
+      <div class="section-head">
+        <div>
+          <span class="section-pill">4 шага к счастью</span>
+          <h2 class="section-title">КАК РОЖДАЕТСЯ SWEETVERSE</h2>
+        </div>
+        <p class="section-note">Нажмите на любой этап маршрута, чтобы заглянуть за кулисы нашей мармеладной мастерской.</p>
+      </div>
+
+      <div class="journey-tabs" id="journeyTabs">
+        <button type="button" class="journey-step-btn active" data-step="0">
+          <span class="step-num">ШАГ 01</span>
+          <div class="step-title">Идея и настроение</div>
+        </button>
+        <button type="button" class="journey-step-btn" data-step="1">
+          <span class="step-num">ШАГ 02</span>
+          <div class="step-title">Натуральные соки</div>
+        </button>
+        <button type="button" class="journey-step-btn" data-step="2">
+          <span class="step-num">ШАГ 03</span>
+          <div class="step-title">Вау-формы и 3D</div>
+        </button>
+        <button type="button" class="journey-step-btn" data-step="3">
+          <span class="step-num">ШАГ 04</span>
+          <div class="step-title">Упаковка с душой</div>
+        </button>
+      </div>
+
+      <div class="journey-stage-card" id="journeyStageCard">
+        <div>
+          <span class="stage-badge" id="stageBadge">ЭТАП 01 • ВДОХНОВЕНИЕ</span>
+          <h3 class="stage-heading" id="stageHeading">Сначала придумываем эмоцию, а потом вкус</h3>
+          <p class="stage-text" id="stageText">
+            Каждый мармелад начинается с вопроса: какое настроение он подарит? Так появились наши четыре вселенные — солнечный ENERGY, нежный LOVE, освежающий FRESH и загадочный MAGIC.
+          </p>
+          <div class="stage-fact" id="stageFact">ФАКТ: на разработку одной коллекции уходит до 30 дегустаций!</div>
+        </div>
+        <div class="stage-polaroid">
+          <span class="polaroid-tape" aria-hidden="true"></span>
+          <img class="stage-photo" id="stagePhoto" src="images/about-step1.jpg" alt="Этап создания мармелада" />
+          <div class="stage-caption" id="stageCaption">4 авторские вселенные вкуса</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= НАШИ 4 ПРАВИЛА СЛАДКОЙ ЖИЗНИ ================= -->
+  <section class="values-section">
+    <div class="section-container">
+      <div class="section-head">
+        <div>
+          <span class="section-pill">Почему нас любят</span>
+          <h2 class="section-title">НАШИ ПРАВИЛА СЛАДКОЙ ЖИЗНИ</h2>
+        </div>
+      </div>
+
+      <div class="values-grid">
+        <article class="value-card val-orange">
+          <span class="value-num">01</span>
+          <div class="value-icon-box icon-orange">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"></path>
+            </svg>
+          </div>
+          <div>
+            <h3 class="value-title">Сочный состав</h3>
+            <p class="value-desc">Используем фруктовые пюре, натуральные соки и мягкий цитрусовый пектин без лишней химии.</p>
+          </div>
+        </article>
+
+        <article class="value-card val-pink">
+          <span class="value-num">02</span>
+          <div class="value-icon-box icon-pink">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2l2.6 6.3L21 9l-5 4.4L17.4 20 12 16.5 6.6 20 8 13.4 3 9l6.4-.7L12 2z"></path>
+            </svg>
+          </div>
+          <div>
+            <h3 class="value-title">Свежесть на 100%</h3>
+            <p class="value-desc">Небольшие партии приезжают каждую неделю — мармелад всегда упругий, мягкий и ароматный.</p>
+          </div>
+        </article>
+
+        <article class="value-card val-mint">
+          <span class="value-num">03</span>
+          <div class="value-icon-box icon-mint">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="8" width="18" height="4" rx="1"></rect>
+              <path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"></path>
+              <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"></path>
+            </svg>
+          </div>
+          <div>
+            <h3 class="value-title">Готовый подарок</h3>
+            <p class="value-desc">Яркие коробочки и стикеры выглядят так, что их хочется подарить без повода и даже без обёртки.</p>
+          </div>
+        </article>
+
+        <article class="value-card val-purple">
+          <span class="value-num">04</span>
+          <div class="value-icon-box icon-purple">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="6"></circle>
+              <ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(-22 12 12)"></ellipse>
+            </svg>
+          </div>
+          <div>
+            <h3 class="value-title">Необычные формы</h3>
+            <p class="value-desc">3D-планеты, сияющие кристаллы, ленты и глянцевые мишки превращают перекус в маленькое шоу.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ПРИГЛАШЕНИЕ В МАГАЗИН (ОТКРЫТКА-БУТИК) ================= -->
+  <section class="visit-section">
+    <div class="visit-card">
+      <div class="visit-content">
+        <span class="visit-eyebrow">Офлайн-бар сладостей</span>
+        <h2 class="visit-title">Заглядывайте к нам в Оренбурге</h2>
+        <p class="visit-desc">
+          Приходите пробовать новинки, выбирать вкусы на развес и собирать подарочные боксы прямо на месте.
+        </p>
+        <div class="visit-chips">
+          <span class="visit-chip">ул. Гагарина, 34</span>
+          <span class="visit-chip">Дегустация новинок</span>
+          <span class="visit-chip">Сбор бокса за 5 минут</span>
+        </div>
+        <a href="catalog.html" class="visit-cta-btn">
+          <span>Перейти в каталог</span>
+          <span>↗</span>
+        </a>
+      </div>
+
+      <div class="visit-side-panel">
+        <div class="visit-stamp">
+          <span class="stamp-status">OPEN • КАЖДЫЙ ДЕНЬ</span>
+          <div class="stamp-city">SWEETVERSE BAR</div>
+          <div class="stamp-address">Оренбург, Гагарина 34</div>
+          <div class="stamp-hours">Пн–Вс: 10:00 — 21:00<br />+7 (988) 555-55-55</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ПОДВАЛ ================= -->
+  <footer class="site-footer" id="contacts">
+    <div class="footer-inner">
+      <div>
+        <a href="index.html" class="brand-logo">
+          <img class="brand-logo-img" src="images/logo-s.png" alt="SWEETVERSE" />
+          <span class="brand-name">
+            <span class="brand-sweet">sweet</span><span class="brand-verse">verse</span>
+            <img class="brand-sparkle" src="images/star.png" alt="" />
+          </span>
+        </a>
+      </div>
+
+      <ul class="footer-nav-list">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="about.html">О нас</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+
+      <ul class="footer-contact-list">
+        <li><span>Оренбург, Гагарина 34</span></li>
+        <li><span>+7 (988) 555-55-55</span></li>
+        <li><span>sweetverse@mail.ru</span></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/about.js"></script>
+</body>
+</html>
