@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SWEETVERSE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Rubik:wght@700;800;900&family=Rubik+Spray+Paint&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/contacts.css" />
+  <link rel="stylesheet" href="css/modals.css" />
+</head>
+<body>
+
+  
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-logo">
+        <img class="brand-logo-img" src="images/logo-s.png" alt="SWEETVERSE" />
+        <span class="brand-name">
+          <span class="brand-sweet">sweet</span><span class="brand-verse">verse</span>
+          <img class="brand-sparkle" src="images/star.png" alt="" />
+        </span>
+      </a>
+
+      <nav class="nav-pill" aria-label="Основное меню">
+        <a href="index.html" class="nav-link">Главная</a>
+        <a href="catalog.html" class="nav-link">Каталог</a>
+        <a href="about.html" class="nav-link">О нас</a>
+        <a href="contacts.html" class="nav-link active">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="searchHeaderBtn" aria-label="Поиск">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn" id="favHeaderBtn" aria-label="Избранное">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="fav-count-dot" id="favCountDot">0</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="profileHeaderBtn" aria-label="Личный кабинет">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </button>
+
+        <button type="button" class="cart-pill-btn" id="cartHeaderBtn">
+          <span>Корзина</span>
+          <span class="cart-count-badge" id="cartCountBadge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  
+  <section class="contacts-hero">
+    <div class="contacts-hero-inner">
+      <div class="hero-top-block">
+        <span class="live-status-pill" id="liveStatusPill">
+          <span class="status-dot" id="statusDot"></span>
+          <span id="liveStatusText">ПРОВЕРЯЕМ РЕЖИМ РАБОТЫ...</span>
+        </span>
+
+        <div class="contacts-hero-title">
+          <span class="layered-word contacts-line-1">
+            <span class="layer-back" aria-hidden="true">SWEET</span>
+            <span class="layer-front">SWEET</span>
+          </span>
+          <span class="layered-word contacts-line-2">
+            <span class="layer-back" aria-hidden="true">СВЯЗЬ С НАМИ</span>
+            <span class="layer-front">СВЯЗЬ С НАМИ</span>
+          </span>
+        </div>
+
+        <p class="contacts-hero-lead">
+          Ждём вас в мармеладном баре в Оренбурге каждый день с 10:00 до 21:00!
+        </p>
+      </div>
+
+      
+      <div class="quick-cards-grid">
+        <div class="contact-sticker-card card-pink">
+          <span class="sticker-mini-tag">АДРЕС</span>
+          <div class="sticker-main-val">Оренбург, Гагарина 34</div>
+          <div class="sticker-sub-val">Ежедневно с 10:00 до 21:00</div>
+        </div>
+
+        <div class="contact-sticker-card card-lime">
+          <span class="sticker-mini-tag">ТЕЛЕФОН</span>
+          <div class="sticker-main-val">+7 (988) 555-55-55</div>
+          <div class="sticker-sub-val">Звонки и сообщения</div>
+        </div>
+
+        <div class="contact-sticker-card card-sky">
+          <span class="sticker-mini-tag">ПОЧТА</span>
+          <div class="sticker-main-val">sweetverse@mail.ru</div>
+          <div class="sticker-sub-val">Для заказов и вопросов</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <main class="contacts-main">
+    <div class="contacts-container">
+
+    
+      <section class="map-section">
+        <div class="map-polaroid">
+          <span class="map-tape" aria-hidden="true"></span>
+          <span class="map-sticker">МЫ ЗДЕСЬ ★</span>
+          <div class="map-frame">
+           <iframe
+  title="Карта SWEETVERSE Оренбург, Гагарина 34"
+  src="https://www.openstreetmap.org/export/embed.html?bbox=55.1410%2C51.7740%2C55.1570%2C51.7820&layer=mapnik&marker=51.777965%2C55.148966">
+</iframe>
+          </div>
+          <div class="map-caption-title">SWEETVERSE CANDY BAR — Оренбург, пр-т Гагарина, 34</div>
+        </div>
+      </section>
+
+    
+      <section class="faq-section">
+        <div class="faq-head">
+          <span class="section-pill">Быстрые ответы</span>
+          <h2 class="section-title">ЧАСТЫЕ ВОПРОСЫ</h2>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Как быстро вы доставляете заказы по Оренбургу?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-answer">
+              Собираем заказ за 15 минут и доставляем курьером по Оренбургу в течение 1–2 часов. Также можно забрать сладости самовывозом на Гагарина, 34.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Можно ли собрать подарочный бокс со своими вкусами?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-answer">
+              Конечно! Приходите в наш мармеладный бар на Гагарина, 34 — мы соберём коробку любого размера и добавим открытку с пожеланием.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Есть ли у вас мармелад на фруктовом пектине без желатина?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-answer">
+              Да, большинство наших коллекций (включая ENERGY и FRESH) приготовлены на натуральном яблочном и цитрусовом пектине — они мягкие, ароматные и подходят вегетарианцам.
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  
+  <footer class="site-footer" id="contacts">
+    <div class="footer-inner">
+      <div>
+        <a href="index.html" class="brand-logo">
+          <img class="brand-logo-img" src="images/logo-s.png" alt="SWEETVERSE" />
+          <span class="brand-name">
+            <span class="brand-sweet">sweet</span><span class="brand-verse">verse</span>
+            <img class="brand-sparkle" src="images/star.png" alt="" />
+          </span>
+        </a>
+      </div>
+
+      <ul class="footer-nav-list">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="about.html">О нас</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+
+      <ul class="footer-contact-list">
+        <li><span>Оренбург, Гагарина 34</span></li>
+        <li><span>+7 (988) 555-55-55</span></li>
+        <li><span>sweetverse@mail.ru</span></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/contacts.js"></script>
+</body>
+</html>
