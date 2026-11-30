@@ -1,4 +1,3 @@
-/* Стили модальных окон (Поиск, Корзина, Вход, Регистрация) в стиле SWEETVERSE */
 .icon-btn {
   position: relative;
 }
@@ -272,4 +271,117 @@
 
 .sv-search-result-link:hover {
   background: #FDF0F6;
+}
+
+
+
+
+.sv-checkout-step {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.sv-back-link {
+  align-self: flex-start;
+  font-size: 13px;
+  font-weight: 700;
+  color: #FF1F8F;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.sv-checkout-block {
+  background: #FFFDF8;
+  border: 2px solid #54234F;
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.sv-checkout-label {
+  font-size: 12px;
+  font-weight: 800;
+  color: #54234F;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.sv-toggle-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.sv-toggle-btn {
+  padding: 9px 10px;
+  border-radius: 10px;
+  border: 2px solid #54234F;
+  background: #FFFFFF;
+  color: #54234F;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: center;
+}
+
+.sv-toggle-btn.active {
+  background: #D6F65A;
+  box-shadow: 2px 2px 0 #54234F;
+}
+
+.sv-input-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.sv-field {
+  width: 100%;
+  padding: 10px 12px;
+  border: 2px solid #54234F;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #54234F;
+  background: #FFFFFF;
+  outline: none;
+}
+
+.sv-field:focus {
+  border-color: #FF1F8F;
+}
+
+.sv-card-box {
+  background: linear-gradient(135deg, #FFEBF6 0%, #F2ECFF 100%);
+  border: 2px dashed #54234F;
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sv-pickup-note {
+  font-size: 13px;
+  font-weight: 600;
+  color: #6B3C65;
+  background: #F4FFCC;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1.5px solid #54234F;
+}
+
+.sv-checkout-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 16px;
+  font-weight: 800;
+  color: #54234F;
+  padding-top: 6px;
 }
