@@ -2,28 +2,23 @@
 var MOOD_THEMES = {
   ALL: {
     tag: "★ CANDY LAB • ВСЕ КОЛЛЕКЦИИ",
-    desc: "Нажмите на любое настроение — вся страница переключится в его атмосферу, цвет и вкус!",
-    ticker: "SWEETVERSE CANDY LAB ★ 4 ВСЕЛЕННЫЕ ВКУСА ★ ВЫБЕРИ СВОЁ НАСТРОЕНИЕ"
+    desc: "Четыре вселенные вкуса в одной коллекции — сочный цитрус, сладкая клубника, бодрящий лайм и космическая магия"
   },
   ENERGY: {
     tag: "⚡ ENERGY MODE • ЦИТРУСОВЫЙ ЗАРЯД",
-    desc: "Солнечная коллекция со вкусом апельсина, манго и маракуйи для яркого настроения!",
-    ticker: "⚡ ENERGY MODE ★ ЗАРЯД ЦИТРУСА И МАНГО ★ СОЛНЕЧНЫЙ ВЗРЫВ ВКУСА"
+    desc: "Солнечная коллекция со вкусом апельсина, манго и маракуйи для яркого настроения!"
   },
   LOVE: {
     tag: "❤️ LOVE MODE • ЯГОДНАЯ НЕЖНОСТЬ",
-    desc: "Клубничные мармеладные мишки и подарочные боксы для самых тёплых моментов!",
-    ticker: "♥ LOVE MODE ★ НЕЖНАЯ КЛУБНИКА И ПЕРСИК ★ ИДЕАЛЬНО ДЛЯ ПОДАРКА"
+    desc: "Клубничные мармеладные мишки и подарочные боксы для самых тёплых моментов!"
   },
   FRESH: {
     tag: "🍏 FRESH MODE • МЯТНАЯ ПРОХЛАДА",
-    desc: "Бодрящие кислые ленты с лаймом и киви — максимум свежести и приятной кислинки!",
-    ticker: "🍏 FRESH MODE ★ ЛАЙМ, КИВИ И МЯТА ★ МАКСИМУМ КИСЛИНКИ"
+    desc: "Бодрящие кислые ленты с лаймом и киви — максимум свежести и приятной кислинки!"
   },
   MAGIC: {
     tag: "✨ MAGIC MODE • КОСМИЧЕСКИЙ ВКУС",
-    desc: "Загадочные 3D-планеты и звёздные кристаллы со вкусом голубики и винограда!",
-    ticker: "✨ MAGIC MODE ★ КОСМИЧЕСКИЕ 3D-ПЛАНЕТЫ ★ ВКУС ГОЛУБИКИ И ЗВЁЗД"
+    desc: "Загадочные 3D-планеты и звёздные кристаллы со вкусом голубики и винограда!"
   }
 };
 
@@ -34,7 +29,6 @@ var selectedMood = "ALL";
 var maxPrice = 1600;
 var sortBy = "popular";
 var onlyFavorites = false;
-var highlightedId = "";
 var cartCounts = {};
 var favoriteIds = {};
 
@@ -88,15 +82,6 @@ function updatePageMoodTheme(items) {
   document.getElementById("showcaseMoodTag").textContent = themeInfo.tag;
   document.getElementById("showcaseDescText").textContent = themeInfo.desc;
 
-  var tickerTrack = document.getElementById("moodTickerTrack");
-  var groupHtml =
-    '<div class="mood-ticker-group"><span>' +
-    themeInfo.ticker +
-    "</span><span>★</span><span>" +
-    themeInfo.ticker +
-    "</span><span>★</span></div>";
-  tickerTrack.innerHTML = groupHtml + groupHtml;
-
   if (items.length > 0) {
     var spotlightItem = items[0];
     document.getElementById("spotlightMoodLabel").textContent = spotlightItem.mood;
@@ -134,7 +119,6 @@ function renderCatalogGrid() {
   var items = getFilteredProducts();
   grid.innerHTML = "";
 
-  document.getElementById("foundCountText").textContent = "Найдено сладостей: " + items.length;
   updatePageMoodTheme(items);
 
   if (productsList.length === 0) {
@@ -163,9 +147,6 @@ function renderCatalogGrid() {
 
     var card = document.createElement("article");
     card.className = "product-card";
-    if (String(key) === String(highlightedId)) {
-      card.classList.add("highlighted");
-    }
     card.setAttribute("data-card-id", key);
 
     card.innerHTML =
@@ -233,7 +214,6 @@ function initCatalogPage() {
     moodButtons[i].addEventListener("click", function () {
       selectedMood = this.getAttribute("data-mood");
       onlyFavorites = false;
-      highlightedId = "";
       syncMoodButtons();
       renderCatalogGrid();
     });
@@ -257,34 +237,11 @@ function initCatalogPage() {
     maxPrice = 1600;
     sortBy = "popular";
     onlyFavorites = false;
-    highlightedId = "";
     priceSlider.value = "1600";
     document.getElementById("priceRangeValue").textContent = "до 1600 ₽";
     sortSelect.value = "popular";
     syncMoodButtons();
     renderCatalogGrid();
-  });
-
-  document.getElementById("surpriseBtn").addEventListener("click", function () {
-    var moodsList = ["ENERGY", "LOVE", "FRESH", "MAGIC"];
-    selectedMood = moodsList[Math.floor(Math.random() * moodsList.length)];
-    maxPrice = 1600;
-    onlyFavorites = false;
-    priceSlider.value = "1600";
-    document.getElementById("priceRangeValue").textContent = "до 1600 ₽";
-    syncMoodButtons();
-
-    var filtered = getFilteredProducts();
-    if (filtered.length > 0) {
-      var randomItem = filtered[Math.floor(Math.random() * filtered.length)];
-      highlightedId = randomItem.slug || randomItem.id;
-    }
-    renderCatalogGrid();
-
-    var targetCard = document.querySelector('[data-card-id="' + highlightedId + '"]');
-    if (targetCard) {
-      targetCard.scrollIntoView({ behavior: "smooth", block: "center" });
-    }
   });
 
   document.getElementById("productsGrid").addEventListener("click", function (event) {
