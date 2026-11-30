@@ -64,89 +64,79 @@
   <section class="catalog-showcase-wrap">
     <div class="catalog-showcase" id="catalogShowcase">
       <div class="catalog-showcase-inner">
-      <div class="showcase-left">
-        <span class="showcase-tag" id="showcaseMoodTag">★ CANDY LAB • ВСЕ КОЛЛЕКЦИИ</span>
-        <div class="showcase-title">
-          <span class="layered-word showcase-line-1">
-            <span class="layer-back" aria-hidden="true">CANDY LAB</span>
-            <span class="layer-front">CANDY LAB</span>
-          </span>
-          <span class="layered-word showcase-line-2">
-            <span class="layer-back" aria-hidden="true">КАТАЛОГ ВКУСОВ</span>
-            <span class="layer-front">КАТАЛОГ ВКУСОВ</span>
-          </span>
+        <div class="showcase-left">
+          <span class="showcase-tag" id="showcaseMoodTag">★ CANDY LAB • ВСЕ КОЛЛЕКЦИИ</span>
+          <div class="showcase-title">
+            <span class="layered-word showcase-line-1">
+              <span class="layer-back" aria-hidden="true">CANDY LAB</span>
+              <span class="layer-front">CANDY LAB</span>
+            </span>
+            <span class="layered-word showcase-line-2">
+              <span class="layer-back" aria-hidden="true">КАТАЛОГ ВКУСОВ</span>
+              <span class="layer-front">КАТАЛОГ ВКУСОВ</span>
+            </span>
+          </div>
+          <p class="showcase-desc" id="showcaseDescText">
+            Четыре вселенные вкуса в одной коллекции — сочный цитрус, сладкая клубника, бодрящий лайм и космическая магия
+          </p>
         </div>
-        <p class="showcase-desc" id="showcaseDescText">
-          Нажмите на любое настроение — вся страница переключится в его атмосферу, цвет и вкус!
-        </p>
-        <div class="showcase-stats-row">
-          <span class="stat-sticker" id="foundCountText">Найдено сладостей: 9</span>
-          <button type="button" class="surprise-btn" id="surpriseBtn">🎲 Удиви меня!</button>
-        </div>
-      </div>
 
-      <!-- Мини-карточка «Выбор коллекции» справа -->
-      <div class="showcase-spotlight" id="showcaseSpotlight">
-        <div class="spotlight-header">
-          <span>★ ХИТ КОЛЛЕКЦИИ</span>
-          <span id="spotlightMoodLabel">SWEETVERSE</span>
-        </div>
-        <div class="spotlight-body">
-          <img class="spotlight-img" id="spotlightImg" src="images/cat-hearts.jpg" alt="Хит коллекции" />
-          <div>
-            <div class="spotlight-title" id="spotlightTitle">Клубничные мишки LOVE</div>
-            <span class="spotlight-price" id="spotlightPrice">450 ₽</span>
+        <!-- Мини-карточка «Хит коллекции» справа -->
+        <div class="showcase-spotlight" id="showcaseSpotlight">
+          <div class="spotlight-header">
+            <span>★ ХИТ КОЛЛЕКЦИИ</span>
+            <span id="spotlightMoodLabel">SWEETVERSE</span>
+          </div>
+          <div class="spotlight-body">
+            <img class="spotlight-img" id="spotlightImg" src="images/cat-hearts.jpg" alt="Хит коллекции" />
+            <div>
+              <div class="spotlight-title" id="spotlightTitle">Клубничные мишки LOVE</div>
+              <span class="spotlight-price" id="spotlightPrice">450 ₽</span>
+            </div>
           </div>
         </div>
       </div>
-      </div>
-    </div>
-
-    <!-- Динамическая лента настроения -->
-    <div class="mood-ticker-wrap" aria-hidden="true">
-      <div class="mood-ticker-track" id="moodTickerTrack"></div>
     </div>
   </section>
 
   <!-- ================= ПОЛНОШИРИННАЯ ПАНЕЛЬ ФИЛЬТРОВ ================= -->
   <section class="filters-panel" aria-label="Фильтры каталога">
     <div class="filters-inner">
-        <div class="filter-row">
-          <span class="filter-label">Настроение:</span>
-          <div class="mood-filter-list" id="moodFilterButtons">
-            <button type="button" class="mood-pill-btn active" data-mood="ALL">Все вкусы</button>
-            <button type="button" class="mood-pill-btn" data-mood="ENERGY">⚡ ENERGY (Цитрус)</button>
-            <button type="button" class="mood-pill-btn" data-mood="LOVE">❤️ LOVE (Клубника)</button>
-            <button type="button" class="mood-pill-btn" data-mood="FRESH">🍏 FRESH (Лайм и мята)</button>
-            <button type="button" class="mood-pill-btn" data-mood="MAGIC">✨ MAGIC (3D-планеты)</button>
-          </div>
+      <div class="filter-row">
+        <span class="filter-label">Настроение:</span>
+        <div class="mood-filter-list" id="moodFilterButtons">
+          <button type="button" class="mood-pill-btn active" data-mood="ALL">Все вкусы</button>
+          <button type="button" class="mood-pill-btn" data-mood="ENERGY">⚡ ENERGY (Цитрус)</button>
+          <button type="button" class="mood-pill-btn" data-mood="LOVE">❤️ LOVE (Клубника)</button>
+          <button type="button" class="mood-pill-btn" data-mood="FRESH">🍏 FRESH (Лайм и мята)</button>
+          <button type="button" class="mood-pill-btn" data-mood="MAGIC">✨ MAGIC (3D-планеты)</button>
+        </div>
+      </div>
+
+      <div class="filter-controls-row">
+        <div class="price-filter-group">
+          <label for="priceRangeInput" class="price-label-line">
+            Максимальная цена: <span class="price-value-accent" id="priceRangeValue">до 1600 ₽</span>
+          </label>
+          <input type="range" id="priceRangeInput" class="price-range-slider" min="250" max="1600" step="50" value="1600" />
         </div>
 
-        <div class="filter-controls-row">
-          <div class="price-filter-group">
-            <label for="priceRangeInput" class="price-label-line">
-              Максимальная цена: <span class="price-value-accent" id="priceRangeValue">до 1600 ₽</span>
-            </label>
-            <input type="range" id="priceRangeInput" class="price-range-slider" min="250" max="1600" step="50" value="1600" />
-          </div>
-
-          <div class="sort-filter-group">
-            <label for="sortSelect" class="filter-label">Сортировка:</label>
-            <select id="sortSelect" class="sort-select">
-              <option value="popular">По популярности</option>
-              <option value="cheap">Сначала дешевле</option>
-              <option value="expensive">Сначала дороже</option>
-            </select>
-            <button type="button" class="reset-filters-btn" id="resetFiltersBtn">Сбросить</button>
-          </div>
+        <div class="sort-filter-group">
+          <label for="sortSelect" class="filter-label">Сортировка:</label>
+          <select id="sortSelect" class="sort-select">
+            <option value="popular">По популярности</option>
+            <option value="cheap">Сначала дешевле</option>
+            <option value="expensive">Сначала дороже</option>
+          </select>
+          <button type="button" class="reset-filters-btn" id="resetFiltersBtn">Сбросить</button>
         </div>
+      </div>
     </div>
   </section>
 
   <!-- ================= СЕТКА КАТАЛОГА ================= -->
   <main class="catalog-main">
     <div class="catalog-container">
-      <!-- Сетка стикер-карточек товаров -->
       <section class="products-grid" id="productsGrid"></section>
     </div>
   </main>
