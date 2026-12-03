@@ -6,11 +6,7 @@
       --white: #FFFFFF;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+   
 
     body {
       font-family: 'Montserrat', sans-serif;
@@ -28,21 +24,7 @@
       flex-direction: column;
     }
 
-    img {
-      max-width: 100%;
-      display: block;
-    }
-
-    button,
-    a {
-      font-family: inherit;
-      border: none;
-      background: none;
-      text-decoration: none;
-      cursor: pointer;
-    }
-
-    /* ================= ШАПКА САЙТА ================= */
+    
     .site-header {
       background: #FFF9EE;
       padding: 12px 28px;
@@ -361,7 +343,7 @@
       flex-wrap: wrap;
     }
 
-    /* ================= ПОДВАЛ САЙТА ================= */
+   
     .site-footer {
       position: relative;
       background-color: var(--cream);

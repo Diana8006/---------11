@@ -12,11 +12,7 @@
       --white: #FFFFFF;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    
 
     body {
       font-family: 'Montserrat', sans-serif;
@@ -32,25 +28,9 @@
       line-height: 1.45;
     }
 
-    img {
-      max-width: 100%;
-      display: block;
-    }
+   
 
-    button,
-    a {
-      font-family: inherit;
-      border: none;
-      background: none;
-      text-decoration: none;
-    }
-
-    button,
-    a {
-      cursor: pointer;
-    }
-
-    /* ================= ШАПКА САЙТА ================= */
+   
     .site-header {
       background: #FFF9EE;
       padding: 12px 28px;
@@ -191,7 +171,7 @@
       z-index: 2;
     }
 
-    /* ================= УНИКАЛЬНЫЙ SPLIT-БАННЕР «О НАС» ================= */
+   
     .about-hero {
       width: 100%;
       background: linear-gradient(90deg, #FFFDF8 0%, #FFF8E6 52%, #FFE0F0 52%, #FF9BD2 100%);
@@ -370,7 +350,7 @@
       transform: rotate(6deg);
     }
 
-    /* ================= ТИКЕР-ЛЕНТА ПОД БАННЕРОМ ================= */
+    
     .story-ticker-bar {
       width: 100%;
       background: var(--berry);
@@ -403,7 +383,7 @@
       100% { transform: translateX(-50%); }
     }
 
-    /* ================= ИНТЕРАКТИВНЫЙ МАРШРУТ «КАК РОЖДАЕТСЯ ВКУС» ================= */
+    
     .story-section {
       padding: 52px 24px 38px;
     }
@@ -452,7 +432,7 @@
       max-width: 300px;
     }
 
-    /* Дорожка-маршрут с пунктирной линией позади шагов */
+    
     .journey-tabs {
       position: relative;
       display: grid;
@@ -519,7 +499,7 @@
       line-height: 1.2;
     }
 
-    /* Карточка раскрытия выбранного этапа с полароид-фото */
+    
     .journey-stage-card {
       background: #FFFFFF;
       border: 2.5px solid var(--berry);
@@ -621,7 +601,7 @@
       text-align: center;
     }
 
-    /* ================= 4 ПРАВИЛА СЛАДКОЙ ЖИЗНИ (ЖУРНАЛЬНАЯ BENTO-СЕТКА) ================= */
+    
     .values-section {
       padding: 36px 24px 60px;
     }
@@ -698,7 +678,7 @@
       line-height: 1.5;
     }
 
-    /* ================= ПРИГЛАШЕНИЕ В МАГАЗИН (ОТКРЫТКА-БУТИК) ================= */
+    
     .visit-section {
       padding: 0 24px 68px;
     }
@@ -861,7 +841,7 @@
       border-top: 2px dashed rgba(84, 35, 79, 0.18);
     }
 
-    /* ================= ПОДВАЛ САЙТА ================= */
+    
     .site-footer {
       position: relative;
       background-color: var(--cream);
@@ -896,7 +876,7 @@
       font-weight: 600;
     }
 
-    /* ================= АДАПТИВ ================= */
+   
     @media (max-width: 980px) {
       .about-hero {
         background: linear-gradient(180deg, #FFFDF8 0%, #FFF8E6 55%, #FFD1EA 100%);
@@ -941,3 +921,26 @@
         grid-template-columns: 1fr;
       }
     }
+    @media (max-width: 480px) {
+  .site-header {
+    padding: 10px 14px;
+  }
+
+  .brand-logo-img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .brand-name {
+    font-size: 22px;
+  }
+
+  .header-actions {
+    gap: 8px;
+  }
+
+  .cart-pill-btn {
+    padding: 4px 6px 4px 12px;
+    font-size: 13px;
+  }
+}

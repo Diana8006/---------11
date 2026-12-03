@@ -1,4 +1,3 @@
-    /* Основные переменные SWEETVERSE + палитра по настроению */
     :root {
       --berry: #54234F;
       --pink: #FF1F8F;
@@ -14,7 +13,7 @@
       --theme-pill-text: #FFFFFF;
     }
 
-    /* Тема ENERGY — солнечный цитрус */
+   
     body.mood-ENERGY {
       --theme-bg-1: #FFF5D6;
       --theme-bg-2: #FFD8A8;
@@ -25,7 +24,7 @@
       --theme-pill-text: #54234F;
     }
 
-    /* Тема LOVE — розовые оттенки */
+    
     body.mood-LOVE {
       --theme-bg-1: #FFE6F3;
       --theme-bg-2: #FFC2E2;
@@ -36,7 +35,7 @@
       --theme-pill-text: #FFFFFF;
     }
 
-    /* Тема FRESH — мятно-лаймовые оттенки */
+    
     body.mood-FRESH {
       --theme-bg-1: #EEFFD6;
       --theme-bg-2: #C7F7EA;
@@ -47,7 +46,7 @@
       --theme-pill-text: #54234F;
     }
 
-    /* Тема MAGIC — фиолетово-лавандовые оттенки */
+    
     body.mood-MAGIC {
       --theme-bg-1: #EFE6FF;
       --theme-bg-2: #D8C4FF;
@@ -58,11 +57,7 @@
       --theme-pill-text: #FFFFFF;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    
 
     body {
       font-family: 'Montserrat', sans-serif;
@@ -78,25 +73,7 @@
       transition: background 0.35s ease;
     }
 
-    img {
-      max-width: 100%;
-      display: block;
-    }
-
-    button,
-    a {
-      font-family: inherit;
-      border: none;
-      background: none;
-      text-decoration: none;
-    }
-
-    button,
-    a {
-      cursor: pointer;
-    }
-
-    /* ================= ШАПКА САЙТА ================= */
+   
     .site-header {
       background: #FFF9EE;
       padding: 12px 28px;
@@ -218,7 +195,7 @@
       justify-content: center;
     }
 
-    /* ================= ДВУХСЛОЙНЫЙ ТЕКСТ ================= */
+    
     .layered-word {
       position: relative;
       display: inline-block;
@@ -237,14 +214,14 @@
       z-index: 2;
     }
 
-    /* ================= ОСНОВНОЙ КОНТЕЙНЕР СТРАНИЦЫ ТОВАРА ================= */
+    
     .product-page-main {
       max-width: 1140px;
       margin: 0 auto;
       padding: 28px 24px 70px;
     }
 
-    /* Хлебные крошки и переключатель товаров */
+    
     .top-bar-row {
       display: flex;
       align-items: center;
@@ -293,7 +270,7 @@
       cursor: pointer;
     }
 
-    /* Главная карточка товара: Слайдер слева + Детали справа */
+    
     .product-layout-card {
       background: #FFFDF8;
       border: 2.5px solid var(--berry);
@@ -307,7 +284,7 @@
       transition: box-shadow 0.35s ease;
     }
 
-    /* ================= СЛАЙДЕР СЛЕВА ================= */
+   
     .slider-column {
       display: flex;
       flex-direction: column;
@@ -374,7 +351,7 @@
     .slider-prev { left: 12px; }
     .slider-next { right: 12px; }
 
-    /* Точки-индикаторы */
+    
     .slider-dots {
       display: flex;
       justify-content: center;
@@ -395,7 +372,7 @@
       background: var(--theme-accent);
     }
 
-    /* Миниатюры 3 фото */
+    
     .slider-thumbs {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -429,7 +406,7 @@
       object-fit: cover;
     }
 
-    /* ================= ОПИСАНИЕ СПРАВА ================= */
+   
     .info-column {
       display: flex;
       flex-direction: column;
@@ -516,7 +493,7 @@
       line-height: 1.55;
     }
 
-    /* Ноты вкуса */
+    
     .section-mini-label {
       font-size: 12px;
       font-weight: 800;
@@ -542,7 +519,7 @@
       border: 1.5px solid var(--berry);
     }
 
-    /* Шкалы сладости и кислинки */
+    
     .meters-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -583,7 +560,7 @@
       border-color: var(--berry);
     }
 
-    /* Блок состава */
+    
     .ingredients-box {
       background: #FFFFFF;
       border: 2px dashed var(--berry);
@@ -598,7 +575,7 @@
       line-height: 1.48;
     }
 
-    /* Панель покупки: Счётчик + Добавить в корзину + Избранное */
+    
     .purchase-bar {
       display: flex;
       align-items: center;
@@ -705,7 +682,7 @@
       transform: translateY(0);
     }
 
-    /* ================= ПОДВАЛ САЙТА ================= */
+   
     .site-footer {
       position: relative;
       background-color: var(--cream);
@@ -740,7 +717,7 @@
       font-weight: 600;
     }
 
-    /* ================= АДАПТИВ ================= */
+    
     @media (max-width: 920px) {
       .product-layout-card {
         grid-template-columns: 1fr;

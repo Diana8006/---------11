@@ -385,3 +385,15 @@
   color: #54234F;
   padding-top: 6px;
 }
+
+@media (max-width: 480px) {
+  .sv-modal-box {
+    width: 94%;
+    max-height: 90vh;
+  }
+
+  .sv-input-grid-2,
+  .sv-toggle-row {
+    grid-template-columns: 1fr;
+  }
+}
