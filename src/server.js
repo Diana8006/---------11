@@ -197,6 +197,9 @@ app.post("/api/subscribe", async (req, res) => {
   }
 });
 
+app.get("/api/test", (req, res) => {
+  res.json({ message: "Сервер работает" });
+});
 app.listen(PORT, () => {
   console.log(`SWEETVERSE запущен: http://localhost:${PORT}/index.html`);
 });
